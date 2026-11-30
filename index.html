@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michelle | QA Engineer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #263449;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #172b4d;
+            color: white;
+            padding: 25px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            background: #172b4d;
+            color: white;
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #dce5f2;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e4b65b;
+            color: #172b4d;
+            padding: 12px 25px;
+            margin-top: 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 55px 8%;
+        }
+
+        h2 {
+            color: #172b4d;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .card h3 {
+            color: #172b4d;
+            margin-bottom: 10px;
+        }
+
+        .card a {
+            color: #245c9c;
+        }
+
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            nav {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2 style="color:white;">Michelle | QA</h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hi, I'm Michelle.</h1>
+    <h2 style="color:#e4b65b;">
+        Quality Assurance Engineer
+    </h2>
+
+    <p>
+        I help fintech companies deliver reliable,
+        secure and seamless digital experiences
+        through detailed software testing.
+    </p>
+
+    <a href="#projects" class="btn">
+        Explore My Work
+    </a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a detail-oriented QA Engineer with
+        experience in fintech applications,
+        payment gateways, web and mobile testing,
+        API testing and software quality assurance.
+
+        I enjoy identifying defects, improving
+        product quality and ensuring that users
+        have a seamless digital experience.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>Manual Testing</h3>
+            <p>Functional, regression, smoke and exploratory testing.</p>
+        </div>
+
+        <div class="card">
+            <h3>API Testing</h3>
+            <p>API validation, response verification and Postman.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fintech Testing</h3>
+            <p>Payment gateways, wallet transactions and transfers.</p>
+        </div>
+
+        <div class="card">
+            <h3>Test Documentation</h3>
+            <p>Test cases, test plans, bug reports and test summaries.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>Jira, Postman, JMeter and Playwright.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mobile & Web Testing</h3>
+            <p>Usability, compatibility and cross-platform testing.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Featured QA Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>Mobile Banking Application</h3>
+            <p>
+                Testing onboarding, KYC, authentication,
+                transfers and transaction flows.
+            </p>
+            <a href="YOUR_PROJECT_LINK">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Payment Gateway Testing</h3>
+            <p>
+                Testing payment processing, transaction
+                status, wallet credits and settlement flows.
+            </p>
+            <a href="YOUR_PROJECT_LINK">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>API Testing</h3>
+            <p>
+                Validating API endpoints, status codes,
+                response data and error handling.
+            </p>
+            <a href="YOUR_PROJECT_LINK">View Project</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Let's Connect</h2>
+
+    <p>
+        Interested in working together?
+        I'd love to connect.
+    </p>
+
+    <p>Email: YOUR_EMAIL_ADDRESS</p>
+
+    <p>
+        LinkedIn:
+        <a href="YOUR_LINKEDIN_URL">
+            View my LinkedIn profile
+        </a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="YOUR_GITHUB_URL">
+            View my GitHub
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Michelle | Quality Assurance Engineer</p>
+</footer>
+Z
+</body>
+</html>
