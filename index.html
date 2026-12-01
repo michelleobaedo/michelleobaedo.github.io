@@ -1,304 +1,335 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Michelle | Senior Quality Assurance Engineer</title>
-    
-.profile-photo {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #e4b65b;
-    margin-bottom: 20px;
-}
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f7fb;
-            color: #263449;
-            line-height: 1.7;
-        }
-
-        header {
-            background: #172b4d;
-            color: white;
-            padding: 25px 8%;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-        }
-
-        .hero {
-            background: #172b4d;
-            color: white;
-            padding: 90px 8%;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 42px;
-            margin-bottom: 15px;
-        }
-
-        .hero p {
-            max-width: 700px;
-            margin: auto;
-            color: #dce5f2;
-        }
-
-        .btn {
-            display: inline-block;
-            background: #e4b65b;
-            color: #172b4d;
-            padding: 12px 25px;
-            margin-top: 25px;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 55px 8%;
-        }
-
-        h2 {
-            color: #172b4d;
-            margin-bottom: 20px;
-            font-size: 28px;
-        }
-
-        .skills, .projects {
-            display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            background: white;
-            padding: 22px;
-            border-radius: 10px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
-        }
-
-        .card h3 {
-            color: #172b4d;
-            margin-bottom: 10px;
-        }
-
-        .card a {
-            color: #245c9c;
-        }
-
-        footer {
-            background: #172b4d;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        @media (max-width: 600px) {
-            .hero h1 {
-                font-size: 30px;
-            }
-
-            nav {
-                gap: 15px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Michelle Obaedo — Senior Quality Assurance Engineer">
+  <title>Michelle Obaedo | Senior QA Engineer</title>
+  <style>
+    :root {
+      --navy: #101b35;
+      --blue: #4776e6;
+      --gold: #e4b65b;
+      --ink: #202a3b;
+      --muted: #667085;
+      --paper: #f7f9fc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header { background: var(--navy); color: white; }
+    nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding: 12px 0;
+    }
+    .brand { display: flex; align-items: center; gap: 13px; }
+    .avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+    }
+    .brand-name { margin: 0; font-size: 18px; }
+    .brand-role { display: block; color: var(--gold); font-size: 12px; }
+    .navlinks { display: flex; gap: 20px; font-size: 14px; }
+    .hero {
+      padding: 85px 0;
+      background: linear-gradient(120deg, #101b35, #172747);
+      color: white;
+    }
+    .eyebrow, .section-kicker {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    h1 { font-size: clamp(38px, 6vw, 62px); line-height: 1.1; }
+    .hero p { max-width: 690px; color: #d7e0f0; font-size: 18px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 19px;
+      border-radius: 8px;
+      margin: 10px 8px 0 0;
+      font-weight: bold;
+    }
+    .btn-primary { background: var(--gold); color: #17233d; }
+    .btn-outline { border: 1px solid white; color: white; }
+    section { padding: 70px 0; }
+    h2 { color: var(--navy); font-size: 34px; }
+    .intro { max-width: 760px; color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 25px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e6eaf1;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 8px 26px rgba(16,27,53,.04);
+    }
+    .card h3 { color: var(--navy); margin-top: 0; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .skills { background: #eef3fb; }
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 25px;
+    }
+    .skill {
+      background: white;
+      padding: 17px;
+      border-radius: 10px;
+      color: var(--navy);
+      font-weight: bold;
+    }
+    .tag {
+      display: inline-block;
+      background: #eaf1ff;
+      color: #3158a8;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      margin: 4px;
+    }
+    .contact { background: var(--navy); color: white; }
+    .contact h2 { color: white; }
+    .contact .intro { color: #d7e0f0; }
+    .contact a {
+      display: inline-block;
+      border: 1px solid #71809d;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin: 8px 8px 0 0;
+    }
+    footer {
+      background: #0b1428;
+      color: #aab6cb;
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+    }
+    @media(max-width: 700px) {
+      .grid, .skill-grid { grid-template-columns: 1fr; }
+      .navlinks { flex-wrap: wrap; gap: 12px; }
+      .hero { padding: 60px 0; }
+    }
+  </style>
 </head>
-
 <body>
 
 <header>
+  <div class="container">
     <nav>
-        <div style="display:flex; align-items:center; gap:12px;">
-    <img src="michelle-profile.png"
-         alt="Michelle Obaedo"
-         style="width:60px; height:60px; border-radius:50%; object-fit:cover; border:2px solid #e4b65b;">
-
-    <div>
-        <h2 style="color:white; margin:0;">
-            Michelle Obaedo
-        </h2>
-
-        <p style="color:#e4b65b; margin:0; font-size:14px;">
-            Senior Quality Assurance Engineer
-        </p>
-    </div>
-</div>
-        <div>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
+      <a class="brand" href="#home">
+        <img class="avatar" src="michelle-profile.png" alt="Michelle Obaedo">
+        <span>
+          <strong class="brand-name">Michelle Obaedo</strong>
+          <span class="brand-role">Senior Quality Assurance Engineer</span>
+        </span>
+      </a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
     </nav>
+  </div>
 </header>
 
-<div class="hero">
-   <img src="michelle-profile.png"
-
-     alt="Michelle"
-
-     style="width:150px; height:150px; border-radius:50%; object-fit:cover; border:4px solid #e4b65b; margin-bottom:20px;">
-
-<h1>Michelle Obaedo</h1>
-
-<h2 style="color:#e4b65b;">
-
-    Building Quality Into Every Digital Experience.
-
-</h2>
-
-<p>
-
-    QA Engineer | Fintech Quality Assurance |
-
-    Manual Testing | API Testing
-
-</p>
-
-<a href="#projects" class="btn">
-
-    Explore My Work
-
-</a>
-
-</div>
-
-<section id="about">
-    <h2>About Me</h2>
-
-    <p>
-        I am a detail-oriented QA Engineer with
-        experience in fintech applications,
-        payment gateways, web and mobile testing,
-        API testing and software quality assurance.
-
-        I enjoy identifying defects, improving
-        product quality and ensuring that users
-        have a seamless digital experience.
-    </p>
-</section>
-
-<section id="skills">
-    <h2>Technical Skills</h2>
-
-    <div class="skills">
-        <div class="card">
-            <h3>Manual Testing</h3>
-            <p>Functional, regression, smoke and exploratory testing.</p>
-        </div>
-
-        <div class="card">
-            <h3>API Testing</h3>
-            <p>API validation, response verification and Postman.</p>
-        </div>
-
-        <div class="card">
-            <h3>Fintech Testing</h3>
-            <p>Payment gateways, wallet transactions and transfers.</p>
-        </div>
-
-        <div class="card">
-            <h3>Test Documentation</h3>
-            <p>Test cases, test plans, bug reports and test summaries.</p>
-        </div>
-
-        <div class="card">
-            <h3>Tools</h3>
-            <p>Jira, Postman, JMeter and Playwright.</p>
-        </div>
-
-        <div class="card">
-            <h3>Mobile & Web Testing</h3>
-            <p>Usability, compatibility and cross-platform testing.</p>
-        </div>
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="eyebrow">Quality • Reliability • User Confidence</div>
+      <h1>Building confidence in every digital experience.</h1>
+      <p>
+        I’m Michelle Obaedo, a detail-oriented QA professional
+        focused on making fintech, web and mobile products
+        more reliable through thoughtful testing, clear
+        communication and practical quality assurance.
+      </p>
+      <a class="btn btn-primary" href="#projects">Explore My Work</a>
+      <a class="btn btn-outline" href="#contact">Get In Touch</a>
     </div>
-</section>
+  </section>
 
-<section id="projects">
-    <h2>Featured QA Projects</h2>
-
-    <div class="projects">
+  <section id="about">
+    <div class="container">
+      <div class="section-kicker">A Little About Me</div>
+      <h2>Quality is more than finding bugs.</h2>
+      <p class="intro">
+        I bring a careful, user-focused approach to software
+        quality, with experience testing fintech products and
+        payment journeys. I look beyond whether a feature works:
+        I consider edge cases, transaction outcomes, usability
+        and the trust customers place in a product.
+      </p>
+      <div class="grid">
         <div class="card">
-            <h3>Mobile Banking Application</h3>
-            <p>
-                Testing onboarding, KYC, authentication,
-                transfers and transaction flows.
-            </p>
-            <a href="YOUR_PROJECT_LINK">View Project</a>
+          <h3>My QA Approach</h3>
+          <p>
+            I translate requirements into clear test scenarios,
+            explore positive and negative paths, investigate
+            unexpected behaviour and communicate defects clearly.
+          </p>
         </div>
-
         <div class="card">
-            <h3>Payment Gateway Testing</h3>
-            <p>
-                Testing payment processing, transaction
-                status, wallet credits and settlement flows.
-            </p>
-            <a href="YOUR_PROJECT_LINK">View Project</a>
+          <h3>Product Areas</h3>
+          <p>
+            Fintech, digital payments, account onboarding,
+            authentication, KYC, wallets, transfers and payment
+            gateway experiences.
+          </p>
         </div>
-
-        <div class="card">
-            <h3>API Testing</h3>
-            <p>
-                Validating API endpoints, status codes,
-                response data and error handling.
-            </p>
-            <a href="YOUR_PROJECT_LINK">View Project</a>
-        </div>
+      </div>
     </div>
-</section>
+  </section>
 
-<section id="contact">
-    <h2>Let's Connect</h2>
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-kicker">What I Work With</div>
+      <h2>Core Skills & Testing Focus</h2>
+      <div class="skill-grid">
+        <div class="skill">Manual Testing</div>
+        <div class="skill">API Testing</div>
+        <div class="skill">Web Application Testing</div>
+        <div class="skill">Mobile Application Testing</div>
+        <div class="skill">Payment Gateway Testing</div>
+        <div class="skill">Functional Testing</div>
+        <div class="skill">Regression Testing</div>
+        <div class="skill">Test Case Design</div>
+        <div class="skill">Bug Reporting</div>
+        <div class="skill">Risk-Based Testing</div>
+        <div class="skill">Jira & Defect Tracking</div>
+        <div class="skill">Playwright (Learning)</div>
+      </div>
+    </div>
+  </section>
 
-    <p>
-        Interested in working together?
-        I'd love to connect.
-    </p>
+  <section id="projects">
+    <div class="container">
+      <div class="section-kicker">Selected Work</div>
+      <h2>QA Case Studies</h2>
+      <p class="intro">
+        Examples of the product journeys and quality risks
+        I focus on. Add approved screenshots and test evidence
+        as you publish each project.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>01. Digital Wallet & Transfers</h3>
+          <p>
+            Tested wallet funding and transfer journeys,
+            transaction status, beneficiary credit, fees,
+            notifications and failure handling.
+          </p>
+          <span class="tag">Fintech</span>
+          <span class="tag">End-to-End</span>
+          <span class="tag">Negative Testing</span>
+        </div>
+        <div class="card">
+          <h3>02. Account Onboarding & KYC</h3>
+          <p>
+            Tested registration, verification steps, required
+            information, validation messages, consent links
+            and incomplete onboarding paths.
+          </p>
+          <span class="tag">Onboarding</span>
+          <span class="tag">KYC</span>
+          <span class="tag">Usability</span>
+        </div>
+        <div class="card">
+          <h3>03. Authentication & Security</h3>
+          <p>
+            Tested login, logout, password recovery, OTP
+            validation and biometric authentication, including
+            repeated actions and navigation behaviour.
+          </p>
+          <span class="tag">Authentication</span>
+          <span class="tag">Mobile</span>
+        </div>
+        <div class="card">
+          <h3>04. Payment Links & Checkout</h3>
+          <p>
+            Reviewed payment amount calculations, transaction
+            fees, checkout totals, payment outcomes and
+            customer notifications.
+          </p>
+          <span class="tag">Payments</span>
+          <span class="tag">API</span>
+          <span class="tag">Reconciliation</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <p>Email: obaedomichelle@gmail.com</p>
+  <section class="skills">
+    <div class="container">
+      <div class="section-kicker">How I Add Value</div>
+      <h2>From Requirement to Release</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>01. Understand</h3>
+          <p>Review requirements, acceptance criteria and user needs.</p>
+        </div>
+        <div class="card">
+          <h3>02. Plan</h3>
+          <p>Identify risks, map user journeys and prepare test scenarios.</p>
+        </div>
+        <div class="card">
+          <h3>03. Validate</h3>
+          <p>Execute functional, exploratory, negative and regression checks.</p>
+        </div>
+        <div class="card">
+          <h3>04. Communicate</h3>
+          <p>Report defects with clear steps, expected results and evidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <p>
-        LinkedIn:
-        <a href="https://www.linkedin.com/in/michelle-obaedo-ab380677">
-            View my LinkedIn profile
-        </a>
-    </p>
-
-    <p>
-        GitHub:
-        <a href="michelleobaedo.github.io
-">
-            View my GitHub
-        </a>
-    </p>
-</section>
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-kicker">Let's Connect</div>
+      <h2>Let's build better software.</h2>
+      <p class="intro">
+        I’m open to remote and international opportunities
+        in Quality Assurance, especially manual testing,
+        fintech, API, web and mobile quality.
+      </p>
+      <a href="mailto:YOUR-EMAIL@example.com">Email Me</a>
+      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">LinkedIn</a>
+      <a href="https://github.com/Zunaira-zunair">GitHub</a>
+    </div>
+  </section>
+</main>
 
 <footer>
-    <p>© 2026 Michelle | Quality Assurance Engineer</p>
+  © <span id="year"></span> Michelle Obaedo · Senior Quality Assurance Engineer
 </footer>
-Z
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
 </body>
 </html>
